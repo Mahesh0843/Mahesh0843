@@ -1,36 +1,34 @@
-👋 Hi, I’m Mahesh Chandra Singuluri  
+<p align="center"><img src="assets/hero.svg" width="100%" align="top" alt="Mahesh, written by a pen in one continuous line. I build apps for small, annoying problems."><a href="https://github.com/Mahesh0843/notes-app"><img src="assets/padnotes.svg" width="100%" align="top" alt="PadNotes: a handwriting app for the Xiaomi Pad 7 and its pen."></a><a href="https://github.com/Mahesh0843/StepLock"><img src="assets/steplock.svg" width="100%" align="top" alt="StepLock: your phone stays locked until you walk."></a><a href="https://github.com/Mahesh0843/Paisora-AI"><img src="assets/paisora.svg" width="100%" align="top" alt="Paisora AI: turns bank SMS into a private spending ledger."></a><a href="https://github.com/Mahesh0843/jobpilot"><img src="assets/jobpilot.svg" width="100%" align="top" alt="JobPilot: fills in job applications. You press submit."></a><a href="https://github.com/Mahesh0843/Bmstracker"><img src="assets/bmstracker.svg" width="100%" align="top" alt="Bmstracker: a Telegram bot that pings you when new movie shows open."></a></p>
 
-- 👀 I’m interested in software development, web technologies, and competitive programming.  
-- 🌱 I’m currently learning advanced Java concepts, database management, and sharpening my problem-solving skills on platforms like LeetCode and CodeChef.  
-- 💞️ I’m looking to collaborate on projects related to web development, Java applications, and database-driven solutions.  
-- 📫 How to reach me: [singulurimahesh123@gmail.com](mailto:singulurimahesh123@gmail.com)  
-- ⚡ Fun fact: I've solved over 400 problems on LeetCode, and I enjoy blending creativity with coding!  
+## Hi, I'm Mahesh Chandra Singuluri
 
-### 🛠️ Technologies & Tools
+Click any panel above to open its code. The short version:
 
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
-![MySQL](https://img.shields.io/badge/MySQL-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![JDBC](https://img.shields.io/badge/JDBC-%2335BDB2.svg?style=for-the-badge&logo=java&logoColor=white)
-![Servlets](https://img.shields.io/badge/Servlets-%230074a3.svg?style=for-the-badge&logo=java&logoColor=white)
-![JSP](https://img.shields.io/badge/JSP-%23E44C65.svg?style=for-the-badge&logo=java&logoColor=white)
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [**PadNotes**](https://github.com/Mahesh0843/notes-app) | Handwritten notebooks with a highlighter, lasso and palm rejection. Imports PDFs, lets you write on them, and exports them again. | Kotlin |
+| [**StepLock**](https://github.com/Mahesh0843/StepLock) | Blocks your apps until you hit a step goal, counted by your Fitbit or your phone. | Kotlin, Health Connect |
+| [**Paisora AI**](https://github.com/Mahesh0843/Paisora-AI) | Reads bank SMS on your phone and sorts your spending into 13 categories. [Get the Android app](https://mahesh0843.github.io/paisora-landing/). | TypeScript, React Native |
+| [**JobPilot**](https://github.com/Mahesh0843/jobpilot) | A Chrome extension that fills in job forms, flags what it can't answer, and never clicks submit. | TypeScript, FastAPI |
+| [**Bmstracker**](https://github.com/Mahesh0843/Bmstracker) | Watches BookMyShow and sends one Telegram message for each new show. | Python, Docker |
 
-### 📈 Coding Profiles
+Also here: an [AI trip planner](https://github.com/Mahesh0843/TravelItinearyAI) built with LangGraph and Streamlit, and a [banking system](https://github.com/Mahesh0843/BankingManagement) built with Java Servlets, JDBC and MySQL.
 
-- ![LeetCode](https://img.shields.io/badge/LeetCode-%23FFA116.svg?style=for-the-badge&logo=leetcode&logoColor=black) - [LeetCode Profile](https://leetcode.com/Mahesh843/)
-- ![CodeChef](https://img.shields.io/badge/CodeChef-%23000000.svg?style=for-the-badge&logo=codechef&logoColor=white) - [CodeChef Profile](https://www.codechef.com/users/mahesh_843)
-- ![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) - [GitHub Profile](https://github.com/Mahesh0843)
+### Tools I use
 
-### 📝 Certifications
-- Python Foundation Certification by Infosys Springboard
+**Languages:** Kotlin, Java, TypeScript, JavaScript, Python<br>
+**Apps and web:** Android, React Native, React, Node.js, Express, FastAPI<br>
+**Data:** MySQL, MongoDB, SQLite
+
+### Problem solving
+
+650+ problems solved on [LeetCode](https://leetcode.com/Mahesh843/). I'm also on [CodeChef](https://www.codechef.com/users/mahesh_843).
+
+### Certifications
+
+- Python Foundation Certification, Infosys Springboard
 - Juniper Networking Cloud Virtual Certification
 
-### 🔧 Projects
-- **Banking Management System**: A comprehensive system for streamlining banking operations using Java, JDBC, and MySQL.
-- **Movie Ticket Booking Portal**: An online platform for movie ticket booking and food ordering, enhancing theater management.
+### Say hello
 
----
-
+I'm happy to collaborate on web, Android and Java projects. Email me at [singulurimahesh123@gmail.com](mailto:singulurimahesh123@gmail.com).
