@@ -25,7 +25,7 @@ class S:
         open(f'{OUT}/{s.name}.svg','w',encoding='utf-8',newline='\n').write(x)
 def line(s,d,phase,extra=''):
     """the one line that runs through every panel, with a pulse racing along it"""
-    c=s.kf([(0,'stroke-dashoffset:1.12'),(phase,'stroke-dashoffset:1.12'),(phase+1.6,'stroke-dashoffset:-.02'),(P,'stroke-dashoffset:-.02')],ease='linear')
+    c=s.kf([(0,'stroke-dashoffset:.12'),(phase,'stroke-dashoffset:.12'),(phase+1.6,'stroke-dashoffset:-1.02'),(P,'stroke-dashoffset:-1.02')],ease='linear')
     s.add(f'<g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="{d}" stroke="{INK}" stroke-width="28"/><path d="{d}" stroke="{PAPER}" stroke-width="16"/>'
           f'<path class="mo {c}" d="{d}" pathLength="1" stroke="{CORAL}" stroke-width="16" stroke-dasharray=".1 4"/></g>')
 def words(s,t,l,x):
@@ -57,7 +57,7 @@ for i,(col,k) in enumerate([(MINT,3),(PINK,2),(CORAL,1)]):
     a=11*k
     w=s.kf([(0,f'transform:translate({a}px,{a}px)'),(1.5,f'transform:translate({-a}px,{a*1.1}px)'),(3,f'transform:translate({-a}px,{-a*.8}px)'),(4,f'transform:translate({a}px,{-a*.8}px)'),(5,f'transform:translate({a}px,{a}px)')],5,DR+.6)
     s.add(f'<g class="{w}" transform="translate({a} {a})"><g transform="{TR}">{draw(INK,34,.12*k)}{draw(col,22,.12*k)}</g></g>')
-pl=s.kf([(0,'stroke-dashoffset:1.12'),(2.2,'stroke-dashoffset:-.02'),(P,'stroke-dashoffset:-.02')],P,DR+1,ease='linear')
+pl=s.kf([(0,'stroke-dashoffset:.12'),(2.2,'stroke-dashoffset:-1.02'),(P,'stroke-dashoffset:-1.02')],P,DR+1,ease='linear')
 s.add(f'<g transform="{TR}">{draw(INK,34,0)}{draw(PAPER,20,0)}<path class="mo {pl}" d="{NAME}" pathLength="1" stroke="{SUN}" stroke-width="20" stroke-dasharray=".1 4"/></g></g>')
 # the pen
 mv=s.kf([(0,'offset-distance:0%'),(DR,'offset-distance:100%')],DR,0,1,EZ)
