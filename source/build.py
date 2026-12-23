@@ -69,6 +69,29 @@ s.save()
 
 RD='M700 -20V230Q700 292 640 292H200Q140 292 140 350V380'   # right to left
 LR='M140 -20V230Q140 292 200 292H640Q700 292 700 350V380'   # left to right
+# ---------------------------------------------------------------- Okalife
+TEAL,AMBER='#0F766E','#FBBF24'
+s=S('okalife',420,TEAL,'Okalife','Two doses get ticked off. The third is missed, so the family gets an alert.')
+line(s,'M700 -20V230Q700 292 640 292H120a32 32 0 0 0 0 64H640Q700 356 700 410V460',.8)
+s.add(s.text('Okalife',56,108,76,PAPER),s.text('Keeps medicines on time',58,162,31,PAPER),s.text('and family in the loop.',58,201,31,PAPER))
+orb=s.kf([(0,'transform:rotate(0deg)'),(P,'transform:rotate(360deg)')],ease='linear')
+s.add(f'<g transform="translate(400 80)"><circle r="33" fill="none" stroke="{PAPER}" stroke-width="8"/><circle r="12" fill="{PAPER}"/><g class="{orb}">'
+ +''.join(f'<circle cx="{x}" cy="{y}" r="9" fill="{AMBER}" stroke="{TEAL}" stroke-width="4"/>' for x,y in [(-16.5,-28.6),(29.9,-13.9),(-8.5,31.9)])+'</g></g>')
+s.add(f'<rect class="ink" x="478" y="26" width="316" height="220" rx="20" fill="{PAPER}"/>')
+for i,(tm,col) in enumerate([('8 am',PINK),('1 pm',COBALT),('9 pm',SUN)]):
+    y=40+i*62; t=1+i*1.7; ok=i<2
+    if i<2: s.add(f'<path d="M500 {y+57}H772" stroke="{INK}" stroke-opacity=".15" stroke-width="3"/>')
+    hop=s.kf([(0,'transform:none'),(t,'transform:none'),(t+.2,'transform:translateY(-12px) rotate(-14deg)'),(t+.45,'transform:none'),(P,'transform:none')])
+    s.add(f'<g class="{hop} o"><g transform="rotate(-30 524 {y+27})"><rect x="502" y="{y+16}" width="44" height="22" rx="11" fill="{PAPER}"/><path d="M524 {y+16}H513a11 11 0 0 0 0 22H524Z" fill="{col}"/><path d="M524 {y+16}V{y+38}" stroke="{INK}" stroke-width="4"/><rect x="502" y="{y+16}" width="44" height="22" rx="11" fill="none" stroke="{INK}" stroke-width="4"/></g></g>'+s.text(tm,562,y+37,29))
+    s.add(f'<rect x="734" y="{y+8}" width="38" height="38" rx="11" fill="#ECE8F7" stroke="{INK}" stroke-width="4"/>')
+    m=s.kf([(0,'transform:scale(0)'),(t+.3,'transform:scale(0)'),(t+.5,'transform:scale(1.3)'),(t+.7,'transform:none'),(9.4,'transform:none'),(9.7,'transform:scale(0)'),(P,'transform:scale(0)')])
+    s.add(f'<g class="{m} o"><rect x="734" y="{y+8}" width="38" height="38" rx="11" fill="{MINT if ok else CORAL}" stroke="{INK}" stroke-width="4"/>'
+     +(f'<path d="M744 {y+28}l7 7l12 -15" fill="none" stroke="{INK}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>' if ok else s.text('!',753,y+37,29,INK,'middle'))+'</g>')
+al=s.kf([(0,'transform:scale(0) rotate(-12deg)'),(5.2,'transform:scale(0) rotate(-12deg)'),(5.5,'transform:scale(1.12) rotate(3deg)'),(5.7,'transform:none')]+[(5.9+i*.1,f'transform:rotate({(-1)**i*2.5}deg)') for i in range(6)]+[(6.6,'transform:none'),(9.4,'transform:none'),(9.7,'transform:scale(0)'),(P,'transform:scale(0) rotate(-12deg)')])
+wd=F.width('Family alerted',27)+44
+s.add(f'<g class="{al} o"><path class="ink" d="M534 222H{534+wd-32:.0f}q16 0 16 16V260q0 16 -16 16H534q-16 0 -16 -16V238q0 -16 16 -16Z" fill="{SUN}"/>'+s.text('Family alerted',540,258,27)+'</g>')
+s.save()
+
 # ---------------------------------------------------------------- PadNotes
 s=S('padnotes',340,PAPER,'PadNotes','A pen draws on a tablet, highlights the drawing, then starts again.')
 s.add(f'<defs><pattern id="g" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="14" cy="14" r="2" fill="#CFC6F5"/></pattern></defs><rect width="840" height="340" fill="url(#g)"/>')
