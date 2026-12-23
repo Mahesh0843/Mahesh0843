@@ -23,7 +23,7 @@ Also here: an [AI trip planner](https://github.com/Mahesh0843/TravelItinearyAI) 
 
 ### Problem solving
 
-650+ problems solved on [LeetCode](https://leetcode.com/Mahesh843/). I'm also on [CodeChef](https://www.codechef.com/users/mahesh_843).
+I'm on [CodeChef](https://www.codechef.com/users/mahesh_843).
 
 ### Certifications
 
