@@ -10,7 +10,7 @@ Click any panel above to open its code. The short version:
 | [**StepLock**](https://github.com/Mahesh0843/StepLock) | Blocks your apps until you hit a step goal, counted by your Fitbit or your phone. | Kotlin, Health Connect |
 | [**Paisora AI**](https://github.com/Mahesh0843/Paisora-AI) | Reads bank SMS on your phone and sorts your spending into 13 categories. [Get the Android app](https://mahesh0843.github.io/paisora-landing/). | TypeScript, React Native |
 | [**JobPilot**](https://github.com/Mahesh0843/jobpilot) | A Chrome extension that fills in job forms, flags what it can't answer, and never clicks submit. | TypeScript, FastAPI |
-| [**Bmstracker**](https://github.com/Mahesh0843/Bmstracker) | Watches BookMyShow and sends one Telegram message for each new show. | Python, Docker |
+| [**Bmstracker**](https://github.com/Mahesh0843/Bmstracker) | Built for the Avengers: Doomsday release. Watches BookMyShow at four Hyderabad cinemas and sends one Telegram message for each new show. | Python, Docker |
 
 Also here: an [AI trip planner](https://github.com/Mahesh0843/TravelItinearyAI) built with LangGraph and Streamlit, and a [banking system](https://github.com/Mahesh0843/BankingManagement) built with Java Servlets, JDBC and MySQL.
 
